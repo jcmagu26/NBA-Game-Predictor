@@ -25,6 +25,10 @@ It is split into two main files:
 
 ---
 
+## 📊 Example Matchup
+- Enter "Boston Celtics" and "Atlanta Hawks"
+- Click Compare and see results
+
 ## 📌 Future Improvements
 - Add live NBA data scraping instead of hard-coded stats  
 - Include season-by-season comparisons  
